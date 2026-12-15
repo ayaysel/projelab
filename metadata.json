@@ -1,0 +1,6 @@
+{
+  "name": "ProjeLab – Fikirden Geleceğe",
+  "description": "7–19 yaş öğrenciler ve öğretmenler için TÜBİTAK 2204-A/B, TEKNOFEST, Erasmus+ (KA122-SCH, KA210-SCH) ve eTwinning yapay zekâ destekli dijital proje atölyesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

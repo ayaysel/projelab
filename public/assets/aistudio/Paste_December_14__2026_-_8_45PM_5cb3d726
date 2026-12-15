@@ -1,0 +1,853 @@
+# PROJELAB – ÖĞRETMEN DANIŞMANLIK VE ETWINNING PROJE MODÜLLERİ
+
+## 47. Geliştirilmiş kullanıcı giriş sistemi
+
+Platformda üç farklı giriş seçeneği oluştur:
+
+- Öğrenci Girişi
+- Öğretmen Girişi
+- Yönetici Girişi
+
+Öğrenciler takma ad, şifre, yaş grubu ve avatar ile kayıt olabilsin.
+
+Öğretmenler doğrulanmış hesapları üzerinden giriş yapabilsin. Öğretmen kayıt ekranında aşağıdaki bilgiler yer alsın:
+
+- Ad ve soyad veya görünen kullanıcı adı
+- E-posta adresi
+- Şifre
+- Branş
+- Eğitim kademesi
+- Görev yapılan kurum
+- Ülke
+- İlgi alanları
+- Proje deneyimi
+- İlgilenilen proje türleri
+
+Kişisel ve kurumsal bilgiler varsayılan olarak diğer kullanıcılara açık olmasın.
+
+Öğretmen hesaplarının yetkilendirilmesi güvenli doğrulama yöntemleriyle gerçekleştirilsin.
+
+Öğretmenler hem kendi projelerini oluşturabilsin hem de öğrencilerin hazırladıkları projelere danışmanlık yapabilsin.
+
+## 48. Öğretmen proje akademisi
+
+Öğretmen girişinden sonra kullanıcıya özel kapsamlı bir proje kontrol paneli oluştur.
+
+Öğretmen panelinde aşağıdaki proje programları ayrı kartlar hâlinde gösterilsin:
+
+- TÜBİTAK 2204-A
+- TÜBİTAK 2204-B
+- TEKNOFEST
+- Erasmus+ KA122-SCH
+- Erasmus+ KA210-SCH
+- eTwinning
+
+Öğretmen çalışma panelinde şu alanlar bulunsun:
+
+- Aktif projelerim
+- Danışmanlık yaptığım projeler
+- Öğrencilerim
+- Proje takımlarım
+- İnceleme bekleyen çalışmalar
+- Öğrenci ilerleme raporları
+- Proje başvuru takvimim
+- Görev ve etkinliklerim
+- Proje değerlendirme araçları
+- Yapay zekâ proje mentorüm
+- Kaydettiğim kaynaklar
+- Uluslararası ortaklarım
+- Proje belgelerim
+- Tamamlanan projelerim
+- Bildirimlerim
+
+Öğretmen farklı yarışmalara ait birden fazla projeyi aynı anda yönetebilsin.
+
+## 49. TÜBİTAK 2204-A ve 2204-B öğretmen danışmanlık merkezi
+
+Öğretmenlerin TÜBİTAK araştırma projelerinde öğrencilere bilimsel ve teknik rehberlik yapabilecekleri özel bir çalışma alanı oluştur.
+
+Bu merkez aşağıdaki özelliklere sahip olsun:
+
+- Güncel yarışma rehberleri
+- Ana alan ve tematik alan açıklamaları
+- Proje fikri geliştirme araçları
+- Bilimsel araştırma yöntemleri
+- Öğrenci seviyesine uygun proje önerileri
+- Literatür tarama araçları
+- Proje raporu hazırlama kılavuzu
+- Bilimsel etik ve izin süreçleri
+- Proje değerlendirme kriterleri
+- Danışman öğretmen sorumlulukları
+- Araştırma ve deney güvenliği
+- Başvuru öncesi kontrol listeleri
+
+Öğretmen yeni bir proje oluştururken yarışma türünü, eğitim kademesini, ana alanı, tematik alanı ve öğrenci takımını belirleyebilsin.
+
+Öğretmen proje geliştirme sürecinde öğrencilere görevler atayabilsin, teslim tarihleri belirleyebilsin ve her aşamayı ayrı ayrı değerlendirebilsin.
+
+## 50. TÜBİTAK bilimsel araştırma rehberi
+
+Öğretmenler için kapsamlı bir bilimsel araştırma ve proje danışmanlığı kılavuzu oluştur.
+
+Kılavuz aşağıdaki konuları içersin:
+
+- Bilimsel araştırma problemi belirleme
+- Araştırma sorusu oluşturma
+- Hipotez geliştirme
+- Nicel araştırma yöntemleri
+- Nitel araştırma yöntemleri
+- Karma araştırma yöntemleri
+- Deneysel araştırma tasarımı
+- Tarama araştırmaları
+- Durum çalışması
+- Tasarım ve geliştirme araştırmaları
+- Evren ve örneklem
+- Veri toplama araçları
+- Bağımlı, bağımsız ve kontrol değişkenleri
+- Geçerlik ve güvenirlik
+- Veri analizi
+- Temel istatistik
+- Bulguların yorumlanması
+- Akademik yazım
+- APA 7 kaynak gösterme
+- Araştırma etiği
+- Özgünlük ve fikrî mülkiyet
+
+Öğretmen seçilen proje türüne uygun araştırma yöntemlerini karşılaştırabilsin.
+
+Yapay zekâ, araştırma yönteminin projeye uygunluğunu değerlendirsin ancak doğrulanmamış veriler, sahte kaynaklar ve gerçekleşmemiş deney sonuçları üretmesin.
+
+## 51. TEKNOFEST öğretmen ve takım danışmanlık merkezi
+
+TEKNOFEST yarışmalarına hazırlanan öğretmenler için ayrı bir proje ve takım yönetim alanı oluştur.
+
+Öğretmenler aşağıdaki işlemleri gerçekleştirebilsin:
+
+- Güncel yarışma kategorilerini inceleme
+- Eğitim kademesine uygun yarışma seçme
+- Yarışma şartnamelerini görüntüleme
+- Takım oluşturma
+- Takım üyelerini belirleme
+- Danışman ve takım kaptanı rollerini tanımlama
+- Takım görevlerini planlama
+- Teknik gereksinimleri inceleme
+- Proje fikri geliştirme
+- Prototip tasarlama
+- Malzeme listesi hazırlama
+- Bütçe oluşturma
+- Test ve doğrulama süreçlerini planlama
+- Yarışma raporlarını hazırlama
+- Sunum ve jüri provasını yönetme
+
+Her yarışmanın rapor ve teslim aşamaları ilgili yılın güncel şartnamesine göre otomatik olarak oluşturulsun.
+
+Ön değerlendirme, detaylı tasarım, kritik tasarım, prototip, sunum ve benzeri aşamalar yalnızca ilgili yarışmanın resmî sürecinde bulunuyorsa gösterilsin.
+
+Tüm TEKNOFEST kategorilerine aynı rapor şablonu uygulanmasın.
+
+## 52. TEKNOFEST mühendislik ve tasarım atölyesi
+
+Öğretmenlerin öğrencileriyle birlikte mühendislik tasarımı gerçekleştirebilecekleri dijital bir çalışma alanı oluştur.
+
+Aşağıdaki modüller yer alsın:
+
+- Problem ve ihtiyaç analizi
+- Hedef kullanıcı belirleme
+- Mevcut çözümlerin incelenmesi
+- Teknik gereksinim listesi
+- Alternatif çözüm geliştirme
+- Karar matrisi
+- Sistem mimarisi
+- Blok diyagram oluşturma
+- Algoritma ve akış şeması
+- Elektronik bileşen planlama
+- Yazılım geliştirme planı
+- Mekanik tasarım planı
+- Malzeme listesi
+- Maliyet hesaplama
+- Prototip geliştirme
+- Test senaryoları
+- Performans ölçütleri
+- Risk değerlendirmesi
+- Hata kayıt sistemi
+- İyileştirme ve yeniden tasarım
+- Ürünleştirme potansiyeli
+
+Öğretmenler prototip geliştirme sürecinde öğrencilerin fotoğraf, video, çizim, kod ve teknik belge yükleyebilecekleri güvenli bir proje portfolyosu oluşturabilsin.
+
+Tehlikeli teknik uygulamalarda yaşa uygun güvenlik uyarıları ve yetişkin gözetimi gereklilikleri gösterilsin.
+
+## 53. Öğretmen ve öğrenci ortak proje çalışma alanı
+
+Öğretmenlerin öğrencileriyle aynı proje üzerinde eş zamanlı veya farklı zamanlarda çalışabilecekleri güvenli bir ortak çalışma sistemi geliştir.
+
+Öğretmen aşağıdaki işlemleri gerçekleştirebilsin:
+
+- Proje oluşturma
+- Güvenli sınıf veya takım davet kodu üretme
+- Öğrenci ekleme
+- Görev atama
+- Teslim tarihi belirleme
+- Proje aşamalarını açma
+- Öğrenci çalışmalarını inceleme
+- Metin üzerinde yorum bırakma
+- Düzenleme önerisi sunma
+- Dosya paylaşma
+- Çalışmaları onaylama
+- Geliştirme için geri gönderme
+- Proje ilerleme raporu oluşturma
+
+Öğrenci öğretmeninin atadığı görevleri kendi panelinde görebilsin.
+
+Her proje aşaması aşağıdaki durumlardan birine sahip olsun:
+
+- Başlanmadı
+- Devam ediyor
+- Öğretmen incelemesinde
+- Düzenleme gerekiyor
+- Onaylandı
+- Tamamlandı
+
+Öğretmen öğrencinin özgün metnini doğrudan değiştirmek yerine düzenleme önerisi bırakabilsin. Metin değişiklikleri ve katkı geçmişi kayıt altına alınsın.
+
+Öğrencinin çalışmaları üzerindeki sahipliği ve fikrî katkısı korunsun.
+
+## 54. Öğretmen değerlendirme ve gelişim takip sistemi
+
+Öğretmenlerin öğrencilerin proje geliştirme becerilerini değerlendirebilecekleri rubrik tabanlı bir sistem oluştur.
+
+Değerlendirme alanları:
+
+- Problem çözme becerisi
+- Bilimsel düşünme
+- Araştırma becerisi
+- Özgün fikir geliştirme
+- Yaratıcılık
+- Algoritmik düşünme
+- Teknik beceri
+- Veri analizi
+- İş birliği
+- Sorumluluk
+- Zaman yönetimi
+- Bilimsel etik
+- Raporlama
+- Sunum becerisi
+
+Öğretmen hazır rubrikleri kullanabilsin veya kendi değerlendirme ölçütlerini oluşturabilsin.
+
+Öğrencinin gelişimi zaman içerisinde grafiklerle gösterilsin.
+
+Öğretmen öğrenci, takım ve proje bazında gelişim raporlarını Word, PDF ve Excel biçimlerinde indirebilsin.
+
+Öğrenciler arasında herkese açık başarı sıralaması oluşturulmasın.
+
+## 55. eTwinning proje geliştirme merkezi
+
+Platforma öğretmenlerin ulusal ve uluslararası eTwinning projeleri hazırlamalarına yardımcı olacak kapsamlı bir eTwinning proje akademisi ekle.
+
+Bu bölüm öğretmenlerin proje fikri geliştirmesinden proje planlamasına, ortak bulmadan etkinlik tasarımına ve kalite etiketi başvurusuna kadar tüm süreci desteklesin.
+
+eTwinning ana sayfasında şu alanlar yer alsın:
+
+- eTwinning nedir?
+- eTwinning başlangıç rehberi
+- Yeni eTwinning projesi oluştur
+- Proje fikirleri
+- Ortak bulma merkezi
+- TwinSpace kullanım rehberi
+- Aylık etkinlik planlayıcı
+- Web 2.0 araçları
+- Ortak ürün geliştirme
+- Öğrenci iş birliği
+- Proje değerlendirme
+- Ulusal Kalite Etiketi rehberi
+- Avrupa Kalite Etiketi bilgilendirmesi
+- Örnek projeler
+- Yapay zekâ eTwinning danışmanı
+- Proje portfolyosu
+- Yaygınlaştırma ve sonuçlar
+
+## 56. eTwinning başlangıç ve platform kullanım kılavuzu
+
+eTwinning konusunda deneyimi olmayan öğretmenler için adım adım bir eğitim modülü oluştur.
+
+Eğitim içerikleri:
+
+- EU Login hesabı oluşturma
+- European School Education Platform kullanımı
+- eTwinning kayıt süreci
+- Öğretmen profili oluşturma
+- Okul bilgilerinin tanımlanması
+- Proje ortakları bulma
+- Ortak arama ilanı hazırlama
+- Proje kurucusu ve ortak öğretmen rolleri
+- Proje başvurusu oluşturma
+- Proje onay süreci
+- TwinSpace çalışma alanı
+- Öğrenci katılımı
+- TwinSpace sayfa oluşturma
+- Materyal paylaşma
+- Forum ve iş birliği araçları
+- Çevrim içi toplantılar
+- Proje sonuçlarını belgeleme
+- Proje kapatma
+- Kalite etiketi başvuru süreci
+
+Her konu kısa anlatımlar, görsel yönergeler, örnek uygulamalar ve kontrol listeleriyle desteklensin.
+
+Platform ekranları ve kullanım adımları değiştiğinde içerikler güncellenebilsin.
+
+## 57. eTwinning proje yazma sihirbazı
+
+Öğretmenlerin kendi eTwinning projelerini adım adım hazırlayabilecekleri etkileşimli bir proje oluşturma sistemi geliştir.
+
+Proje hazırlama aşamaları:
+
+1. Proje konusu belirleme
+2. Hedef yaş grubunu seçme
+3. Proje süresini belirleme
+4. Proje başlığı oluşturma
+5. Proje akronimi oluşturma
+6. Proje ortaklarını belirleme
+7. Proje özetini hazırlama
+8. Proje amaçlarını oluşturma
+9. Öğrenme hedeflerini belirleme
+10. Öğretim programıyla ilişkilendirme
+11. Disiplinler arası bağlantıları belirleme
+12. Öğrenci rollerini tanımlama
+13. Öğretmen görev dağılımı
+14. Aylık çalışma takvimi
+15. Ortak etkinliklerin planlanması
+16. Uluslararası karma öğrenci grupları
+17. Web 2.0 araçlarının belirlenmesi
+18. Ortak ürünlerin planlanması
+19. E-güvenlik ve dijital etik
+20. Ölçme ve değerlendirme
+21. Yaygınlaştırma
+22. Sürdürülebilirlik
+23. Proje sonuçları
+24. Kalite etiketi hazırlığı
+25. Proje kapanış raporu
+
+Her aşamada açıklamalar, örnek metinler, yönlendirici sorular, düzenlenebilir şablonlar, yapay zekâ desteği ve kontrol listeleri bulunsun.
+
+Oluşturulan proje planı Türkçe ve İngilizce olarak dışa aktarılabilsin.
+
+## 58. eTwinning akıllı proje fikri oluşturucu
+
+Öğretmenler aşağıdaki özellikleri seçerek proje fikirleri geliştirebilsin:
+
+- Öğrenci yaş grubu
+- Eğitim kademesi
+- Branş
+- Proje süresi
+- Proje dili
+- Ortak ülke sayısı
+- Tematik alan
+- Kullanılabilecek dijital araçlar
+- Öğrencilerin teknoloji düzeyi
+- Disiplinler arası çalışma alanları
+- Beklenen ortak ürünler
+
+Proje temaları arasında şunlar bulunsun:
+
+- Dijital vatandaşlık
+- Güvenli internet
+- Siber zorbalık
+- Yapay zekâ okuryazarlığı
+- Kodlama ve robotik
+- STEM ve STEAM
+- Çevre ve iklim değişikliği
+- Geri dönüşüm
+- Sıfır atık
+- Sağlıklı yaşam
+- Sağlıklı beslenme
+- Kültürel miras
+- Sanat ve edebiyat
+- Yaratıcı yazarlık
+- Matematik ve bilim
+- Demokrasi ve insan hakları
+- Medya okuryazarlığı
+- Dijital hikâye anlatımı
+- Oyun tabanlı öğrenme
+- Sürdürülebilir kalkınma amaçları
+- Kapsayıcı eğitim
+- Aile katılımı
+- Kültürler arası iletişim
+
+Sistem seçilen özelliklere göre yaşa uygun proje fikirleri, öğrenme hedefleri, etkinlik önerileri ve ortak ürün seçenekleri sunsun.
+
+## 59. eTwinning aylık etkinlik planlayıcı
+
+Öğretmenlerin farklı sürelerde eTwinning projeleri planlayabilecekleri etkileşimli bir takvim oluştur.
+
+Proje süresi haftalık veya aylık olarak belirlenebilsin.
+
+Her etkinlik için aşağıdaki bilgiler girilebilsin:
+
+- Etkinlik adı
+- Etkinlik tarihi
+- Etkinlik amacı
+- İlgili öğrenme kazanımı
+- Hedef yaş grubu
+- Sorumlu öğretmen
+- Katılımcı okullar
+- Öğrenci görevleri
+- Kullanılacak dijital araçlar
+- Uygulama yöntemi
+- Ortak çalışma biçimi
+- Beklenen ürün
+- Değerlendirme yöntemi
+- TwinSpace sayfası veya kanıt bağlantısı
+
+Etkinlikler sürükle-bırak yöntemiyle yeniden sıralanabilsin.
+
+Öğretmen aylık planları Word, PDF ve Excel olarak indirebilsin.
+
+Planlanan etkinlikler proje takvimine otomatik olarak aktarılsın.
+
+## 60. eTwinning uluslararası öğrenci iş birliği merkezi
+
+Projelerde yalnızca farklı okulların benzer etkinlikler yapmasını değil, öğrencilerin gerçek anlamda ortak çalışmalar gerçekleştirmesini destekleyen bir planlama modülü oluştur.
+
+Modülde aşağıdaki iş birliği türleri yer alsın:
+
+- Uluslararası karma öğrenci takımları
+- Ortak hikâye yazma
+- Ortak dijital kitap
+- Ortak bilimsel araştırma
+- Ortak anket ve veri analizi
+- Ortak poster
+- Ortak dijital dergi
+- Ortak kodlama projesi
+- Ortak çevre etkinliği
+- Ortak sanat çalışması
+- Ortak oyun tasarımı
+- Ortak video senaryosu
+- Ortak podcast
+- Kültürel karşılaştırma etkinlikleri
+- Çevrim içi öğrenci toplantıları
+
+Her ortak ürün için hangi okulun, öğretmenin ve öğrenci grubunun hangi katkıyı sağlayacağı planlanabilsin.
+
+Öğrencilerin uluslararası iletişimleri öğretmen gözetiminde ve yaşa uygun güvenlik koşulları altında gerçekleştirilsin.
+
+Platform, TwinSpace'in yerine geçen resmî bir iletişim ortamı olarak sunulmasın. Gerekli durumlarda kullanıcıları resmî TwinSpace çalışma alanına yönlendirsin.
+
+## 61. Öğretim programı ve kazanım eşleştirme aracı
+
+Öğretmenlerin eTwinning, TÜBİTAK ve TEKNOFEST proje etkinliklerini kendi dersleriyle ilişkilendirebilecekleri bir kazanım eşleştirme modülü oluştur.
+
+Öğretmen aşağıdaki bilgileri seçebilsin:
+
+- Eğitim kademesi
+- Sınıf seviyesi
+- Ders
+- Ünite veya tema
+- Öğrenme çıktısı
+- İlgili beceri
+- Proje etkinliği
+
+Türkiye Yüzyılı Maarif Modeli ve yürürlükteki öğretim programları dikkate alınsın.
+
+Sistem proje etkinliklerinin ilgili öğrenme çıktılarıyla nasıl ilişkilendirilebileceğini açıklasın.
+
+Aşağıdaki beceri alanlarına yönelik eşleştirmeler yapılabilsin:
+
+- Dijital okuryazarlık
+- Bilgi okuryazarlığı
+- Bilimsel düşünme
+- Problem çözme
+- Eleştirel düşünme
+- Yaratıcılık
+- İş birliği
+- İletişim
+- Sosyal-duygusal öğrenme
+- Kültürel farkındalık
+- Çevre okuryazarlığı
+- Algoritmik düşünme
+
+Resmî öğretim programlarında bulunmayan öğrenme çıktıları veya kazanım kodları üretilmesin.
+
+## 62. eTwinning Web 2.0 ve dijital araç kütüphanesi
+
+Öğretmenlerin proje etkinliklerinde kullanabilecekleri dijital araçları inceleyebilecekleri filtrelenebilir bir kütüphane oluştur.
+
+Araç kategorileri:
+
+- Dijital poster tasarımı
+- Sunum hazırlama
+- Etkileşimli içerik oluşturma
+- Ortak çalışma panoları
+- Dijital hikâye
+- E-kitap hazırlama
+- Video ve animasyon
+- Podcast ve ses kaydı
+- Anket ve değerlendirme
+- Eğitsel oyun
+- Kodlama
+- Zihin haritası
+- Dijital sergi
+- Sanal müze
+- Yapay zekâ destekli eğitim araçları
+
+Her araç için aşağıdaki bilgiler gösterilsin:
+
+- Aracın adı
+- Kullanım amacı
+- Uygun yaş grubu
+- Ücretsiz veya ücretli kullanım seçenekleri
+- Hesap gereksinimi
+- Öğrenci kullanımına uygunluk
+- Veri güvenliği ve gizlilik bilgileri
+- Resmî web sitesi
+- Örnek eTwinning etkinliği
+- Kullanım kılavuzu
+
+Araçların güncel kullanım koşulları doğrulanmadan çocuklara uygun oldukları kesin olarak belirtilmesin.
+
+## 63. eTwinning kalite etiketi hazırlık merkezi
+
+Öğretmenlerin Ulusal Kalite Etiketi başvurularına hazırlanmalarını sağlayacak kapsamlı bir rehber oluştur.
+
+Güncel kalite etiketi kriterlerini esas alan değerlendirme modülleri geliştir.
+
+Değerlendirme alanları aşağıdaki konuları kapsasın:
+
+- Pedagojik yaklaşımlar
+- Öğretim programıyla bütünleşme
+- Ortak okullar arasındaki iş birliği
+- Teknolojinin uygun ve güvenli kullanımı
+- Proje sonuçları
+- Projenin belgelenmesi ve değerlendirilmesi
+
+Kriterlerin adları, kapsamı ve değerlendirme yöntemi güncel resmî rehberden alınsın.
+
+Her kriter için:
+
+- Ayrıntılı açıklama
+- Örnek uygulamalar
+- Gerekli kanıt türleri
+- Öğretmen öz değerlendirme soruları
+- Kontrol listesi
+- Kanıt yükleme alanı
+- Yapay zekâ geri bildirimi
+- Geliştirme önerileri
+
+bulunsun.
+
+Öğretmen proje kanıtlarını ilgili kriterlerle eşleştirebilsin.
+
+Avrupa Kalite Etiketi için güncel uygunluk ve seçim süreci ayrı olarak açıklansın. Ulusal ve Avrupa kalite etiketlerinin süreçleri birbirine karıştırılmasın.
+
+Sistem herhangi bir kalite etiketi veya ödül kazanılacağını garanti etmesin.
+
+## 64. eTwinning dijital proje portfolyosu
+
+Her eTwinning projesi için otomatik olarak düzenlenebilir bir dijital portfolyo alanı oluştur.
+
+Portfolyoda aşağıdaki bölümler yer alsın:
+
+- Proje tanıtımı
+- Proje logosu
+- Proje afişi
+- Ortak okul bilgileri
+- Öğretmen tanıtımları
+- Proje amaçları
+- Aylık etkinlikler
+- Öğrenci çalışmaları
+- Uluslararası ortak ürünler
+- Karma takım çalışmaları
+- Çevrim içi toplantı kanıtları
+- Öğretim programı bağlantıları
+- E-güvenlik çalışmaları
+- Ön değerlendirme
+- Son değerlendirme
+- Öğretmen görüşleri
+- Öğrenci görüşleri
+- Proje sonuçları
+- Yaygınlaştırma faaliyetleri
+- Kalite etiketi kanıtları
+
+Öğretmen dosya, görsel, video bağlantısı, TwinSpace bağlantısı ve doküman ekleyebilsin.
+
+Portfolyo otomatik olarak PDF raporuna veya dijital sergi sayfasına dönüştürülebilsin.
+
+Öğrencilerin kişisel verileri, yüz fotoğrafları ve çalışmaları gerekli izinler olmadan herkese açık hâle getirilmesin.
+
+## 65. eTwinning yapay zekâ danışmanı
+
+Öğretmenlere yönelik özel bir eTwinning yapay zekâ rehberi oluştur.
+
+Asistan aşağıdaki konularda destek sağlayabilsin:
+
+- Proje konusu geliştirme
+- Proje adı ve akronim oluşturma
+- Proje özeti yazma
+- Proje amaçlarını geliştirme
+- Türkçe ve İngilizce proje açıklamaları
+- Ortak arama ilanı hazırlama
+- Aylık etkinlik planlama
+- Yaşa uygun etkinlik geliştirme
+- Uluslararası karma takım oluşturma planı
+- Ortak ürün önerileri
+- Web 2.0 araçları önerme
+- Öğretim programı eşleştirme
+- Disiplinler arası çalışma
+- E-güvenlik etkinlikleri
+- Ölçme ve değerlendirme araçları
+- Öğrenci ve öğretmen anketleri
+- Proje sonuç raporu
+- Kalite etiketi başvuru metni değerlendirme
+- Yaygınlaştırma planı
+- Proje sürdürülebilirliği
+
+Asistan proje sürecinde gerçekleştirilmemiş etkinlikleri gerçekleştirilmiş gibi göstermesin.
+
+Sahte öğrenci çalışmaları, ortak ürünler, anket sonuçları veya kalite etiketi kanıtları üretmesin.
+
+## 66. eTwinning öğrenci çalışma alanı
+
+Öğrenciler öğretmenlerinin oluşturduğu güvenli davet koduyla eTwinning proje çalışma alanına katılabilsin.
+
+Öğrenci panelinde aşağıdaki alanlar bulunsun:
+
+- Katıldığım eTwinning projeleri
+- Proje hakkında bilgiler
+- Bu ayın etkinlikleri
+- Görevlerim
+- Takımım
+- Ortak ürün çalışmalarım
+- Öğretmen duyuruları
+- Eğitim materyalleri
+- Etkinlik dosyalarım
+- Tamamlanan görevlerim
+- Proje takvimim
+- Öğretmen geri bildirimlerim
+- Dijital portfolyom
+
+Öğrenciler öğretmenlerinin belirlediği görevleri tamamlayabilsin ve çalışmalarını yükleyebilsin.
+
+Öğrenci hesapları uluslararası ortak arama ilanı yayımlayamasın veya doğrulanmamış yetişkinlerle iletişim kuramasın.
+
+## 67. Öğretmenler için ortak proje araçları
+
+TÜBİTAK, TEKNOFEST, Erasmus+ ve eTwinning projelerinin tamamında kullanılabilecek ortak dijital araçlar oluştur.
+
+- Proje fikri oluşturucu
+- Sorun ağacı
+- Amaç ağacı
+- Zihin haritası
+- SWOT analizi
+- 5 Neden analizi
+- Balık kılçığı diyagramı
+- Paydaş analizi
+- İhtiyaç analizi
+- SMART hedef oluşturucu
+- Mantıksal çerçeve matrisi
+- Gantt şeması
+- Görev dağılımı tablosu
+- Proje takvimi
+- Bütçe planlayıcı
+- Risk analizi
+- Araştırma günlüğü
+- Anket ve değerlendirme formu
+- Rubrik oluşturucu
+- Grafik ve veri analizi
+- Kaynakça oluşturucu
+- Poster ve sunum hazırlama
+- Sertifika taslakları
+- Proje bülteni oluşturucu
+- Dijital portfolyo
+- Yaygınlaştırma planı
+
+Araçlar bağımsız olarak veya bir projeye bağlı biçimde kullanılabilsin.
+
+## 68. Öğretmen eğitim akademisi
+
+Öğretmenlerin mesleki gelişimlerini destekleyen eğitim modülleri oluştur.
+
+- TÜBİTAK proje danışmanlığı
+- TEKNOFEST proje ve takım yönetimi
+- Erasmus+ proje yazma
+- eTwinning proje geliştirme
+- Bilimsel araştırma yöntemleri
+- STEM ve STEAM eğitimi
+- Yapay zekânın eğitimde kullanımı
+- Dijital pedagojik beceriler
+- Proje tabanlı öğrenme
+- Problem temelli öğrenme
+- Tasarım odaklı düşünme
+- Disiplinler arası öğretim
+- Öğrenci değerlendirme
+- Bilimsel etik
+- Akademik yazım
+- Eğitimde veri analizi
+- Dijital güvenlik
+- Uluslararası proje iş birliği
+
+Eğitimler konu anlatımı, uygulama örneği, etkileşimli görev, mini değerlendirme ve kişisel ilerleme takibi içersin.
+
+Tamamlanan eğitimler için platform içi başarı belgeleri oluşturulabilsin. Bu belgelerin resmî hizmet içi eğitim sertifikası olmadığı açıkça belirtilsin.
+
+## 69. Kurumsal proje yönetimi
+
+Okul yöneticileri ve yetkili proje koordinatörleri için kurumsal proje takip sistemi oluştur.
+
+Bu panelde yetkili kullanıcılar aşağıdaki bilgileri görüntüleyebilsin:
+
+- Kurumda yürütülen projeler
+- Proje türlerine göre dağılım
+- Proje danışmanları
+- Katılımcı öğrenci sayıları
+- Aktif ve tamamlanan projeler
+- Başvuru durumları
+- Yaklaşan teslim tarihleri
+- Proje faaliyetleri
+- Kurumsal başarılar
+- Uluslararası ortaklıklar
+- Proje sonuçları
+- Yıllık proje faaliyet raporu
+
+Okul yöneticileri yalnızca yetkili oldukları kurumun verilerine erişebilsin.
+
+Kurumun yıllık proje faaliyet raporu otomatik olarak hazırlanabilsin.
+
+## 70. Akıllı proje öneri ve uygunluk sistemi
+
+Öğretmenlerin proje fikirlerinin hangi programa daha uygun olduğunu belirleyebilecekleri karar destek modülü oluştur.
+
+Öğretmen bir problem veya proje fikri yazdığında sistem aşağıdaki programları karşılaştırsın:
+
+- TÜBİTAK 2204-A
+- TÜBİTAK 2204-B
+- TEKNOFEST
+- Erasmus+ KA122-SCH
+- Erasmus+ KA210-SCH
+- eTwinning
+
+Karşılaştırma şu ölçütlere göre yapılsın:
+
+- Projenin amacı
+- Hedef kitle
+- Araştırma niteliği
+- Teknik tasarım gereksinimi
+- Uluslararası iş birliği
+- Öğrenme hareketliliği
+- Öğretmen mesleki gelişimi
+- Öğrenci iş birliği
+- Proje süresi
+- Beklenen sonuçlar
+- Güncel uygunluk koşulları
+
+Sistem uygun programları gerekçeleriyle birlikte önersin.
+
+Aynı fikir farklı programlara uyarlanabiliyorsa her program için amaç, yöntem ve faaliyet yapısının nasıl farklılaştırılması gerektiğini açıklasın.
+
+Çifte finansman, özgünlük ve eş zamanlı başvuruya ilişkin geçerli kurallar konusunda kullanıcıyı bilgilendirsin.
+
+## 71. Öğretmenlere özel akıllı proje mentorü
+
+Öğretmenlerin tüm proje türleri hakkında soru sorabileceği merkezi bir yapay zekâ danışmanı oluştur.
+
+Öğretmen sohbet başlangıcında proje türünü seçebilsin.
+
+Yapay zekâ, seçilen programın güncel rehberlerini ve değerlendirme kriterlerini esas alarak yanıt versin.
+
+Asistan aşağıdaki işlevlere sahip olsun:
+
+- Proje fikrini değerlendirme
+- Uygun yarışma veya program önerme
+- Proje metnini geliştirme
+- Araştırma yöntemini değerlendirme
+- Etkinlik planı hazırlama
+- Proje bütçesini inceleme
+- Öğrenci görevleri oluşturma
+- Proje takvimi geliştirme
+- Bilimsel etik kontrolü
+- Teknik riskleri belirleme
+- Kaynak önerme
+- Sanal jüri değerlendirmesi
+- Uluslararası proje metni düzenleme
+- Türkçe ve İngilizce çeviri
+- Proje belgelerini analiz etme
+
+Öğretmen kendi hazırladığı Word, PDF ve Excel dosyalarını yükleyebilsin.
+
+Yapay zekâ dosyaları inceleyerek eksik alanları, tutarsızlıkları ve geliştirilmesi gereken bölümleri belirleyebilsin.
+
+Dosyalarda bulunan öğrenci kişisel verilerinin korunması için güvenlik ve anonimleştirme önlemleri uygulanmalıdır.
+
+## 72. Ortak resmî kaynak ve güncelleme sistemi
+
+Platformdaki tüm proje programları için merkezi bir resmî kaynak yönetim sistemi oluştur.
+
+TÜBİTAK, TEKNOFEST, Türkiye Ulusal Ajansı, Avrupa Komisyonu, European School Education Platform, eTwinning ve MEB kaynaklarına erişim sağla.
+
+Her kaynak için:
+
+- Kaynak adı
+- Resmî bağlantı
+- İlgili proje programı
+- Başvuru yılı
+- Belge sürümü
+- Yayın tarihi
+- Son kontrol tarihi
+- Güncellik durumu
+
+gösterilsin.
+
+Yarışma ve proje koşulları değiştiğinde ilgili modüller yönetici onayıyla güncellenebilsin.
+
+Yapay zekâ tarafından verilen program bilgilerinde kullanılan resmî kaynaklar gösterilsin.
+
+## 73. Güncellenmiş ana sayfa ve navigasyon
+
+Platformun ana sayfasında öğrenci ve öğretmen akademilerine ayrı giriş kartları oluştur.
+
+Ana menüyü aşağıdaki yapıda düzenle:
+
+- Ana Sayfa
+- Hakkımızda
+- Öğrenci Akademisi
+- Öğretmen Akademisi
+- Proje Programları
+- Yapay Zekâ Merkezi
+- Dijital Araçlar
+- Kaynak Kütüphanesi
+- Etkinlikler
+- Proje Takvimi
+- Proje Galerisi
+- İletişim
+
+Öğrenci ve öğretmen akademilerinin tasarım dili farklılaşsın.
+
+Öğrenci akademisi renkli, yaşa uygun, etkileşimli ve oyunlaştırılmış bir arayüze sahip olsun.
+
+Öğretmen akademisi daha profesyonel, düzenli, veri odaklı ve üretkenliği destekleyen bir arayüze sahip olsun.
+
+Ortak proje programları kullanıcı rolüne göre farklı kontrol panelleriyle açılsın.
+
+## 74. Nihai teknik gereksinimler
+
+Tüm yeni modülleri mevcut ProjeLab mimarisiyle bütünleştir.
+
+Öğrenci, öğretmen, kurum yöneticisi ve platform yöneticisi yetkilerini güvenli biçimde birbirinden ayır.
+
+Projeler, kullanıcı rolleri, kurumlar, takım üyelikleri, görevler, yorumlar, dosyalar, etkinlikler, değerlendirmeler, program rehberleri ve başvuru yılları için ilişkisel veri tabanı yapısı oluştur.
+
+Bir öğretmen aynı anda hem TÜBİTAK danışmanı, hem TEKNOFEST takım danışmanı, hem Erasmus+ proje koordinatörü hem de eTwinning proje ortağı olarak çalışabilsin.
+
+Her proje kendi programına uygun bağımsız iş akışına sahip olsun.
+
+Projeler arasında uygun şablonların ve kaynakların yeniden kullanılmasına izin ver; ancak programların değerlendirme kriterlerini ve başvuru koşullarını birbirine karıştırma.
+
+Tüm ekranlar, butonlar, menüler, form alanları, kayıt sistemleri, proje aşamaları, yapay zekâ bağlantıları ve dosya çıktıları gerçek anlamda çalışır durumda olsun.
+
+Öğrencilerin ve öğretmenlerin çalışmaları otomatik kaydedilsin.
+
+Mevcut kullanıcıların projeleri yeni modüller eklenirken kaybolmasın.
+
+Geliştirme tamamlandığında kullanıcı yetkileri, veri güvenliği, proje aşamaları, mobil uyumluluk, yapay zekâ entegrasyonu ve tüm modüllerin işlevselliği ayrı ayrı test edilsin.
+
+Nihai ürün yalnızca bir bilgi sitesi değil; öğrencilerin, öğretmenlerin ve eğitim kurumlarının ulusal ve uluslararası projeleri planlayabildiği, geliştirebildiği, değerlendirebildiği ve yönetebildiği kapsamlı bir dijital proje ekosistemi olsun.
