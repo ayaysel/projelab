@@ -19,5 +19,14 @@
   <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-blue-600/20 selection:text-blue-900 dark:selection:text-blue-100">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        if (!window.location.hostname.endsWith('.github.io')) return;
+        if (!document.querySelector('script[src*="/src/main.tsx"]')) return;
+        if (!window.location.pathname.includes('/docs')) {
+          window.location.replace('./docs/');
+        }
+      })();
+    </script>
   </body>
 </html>

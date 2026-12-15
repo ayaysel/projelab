@@ -111,8 +111,9 @@ export default function App() {
     apiFetch('/api/stats/visit', { method: 'POST', body: JSON.stringify({ path: '/' }) }).catch(() => {});
   }, [loadBootstrap]);
 
-  // Observe Firebase Google authentication state
+  // Observe Firebase Google authentication state (full-stack mode only)
   useEffect(() => {
+    if (isStandaloneMode() || !auth) return;
     const unsub = onAuthStateChanged(auth, async (fbUser) => {
       if (fbUser && !getSessionToken()) {
         try {

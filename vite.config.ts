@@ -4,14 +4,14 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
   return {
-    base: './',
+    base: command === 'build' ? './' : '/',
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ and writes .nojekyll so GitHub Pages
-      // and production builds resolve all relative assets without errors.
+      // Copies src/assets into dist/ and writes .nojekyll + 404.html so GitHub Pages
+      // and production builds resolve all relative assets and routes without errors.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
@@ -27,6 +27,10 @@ export default defineConfig(() => {
           }
           if (fs.existsSync(distDir)) {
             fs.writeFileSync(path.join(distDir, '.nojekyll'), '');
+            const builtIndex = path.join(distDir, 'index.html');
+            if (fs.existsSync(builtIndex)) {
+              fs.copyFileSync(builtIndex, path.join(distDir, '404.html'));
+            }
           }
         },
       },

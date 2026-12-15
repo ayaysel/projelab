@@ -87,7 +87,7 @@ async function buildStandaloneHtml() {
   </head>
   <body>
     <div id="root"></div>
-    <script>window.__PROJELAB_STANDALONE__ = true;</script>
+    <script>window.__PROJELAB_STANDALONE__ = true; window.process = window.process || { env: { NODE_ENV: 'production' } }; window.global = window.global || window;</script>
     <script>${safeJs}</script>
   </body>
 </html>
@@ -97,7 +97,14 @@ async function buildStandaloneHtml() {
   fs.mkdirSync(outDir, { recursive: true });
   const outFile = path.join(outDir, 'projelab-standalone.html');
   fs.writeFileSync(outFile, html, 'utf8');
-  console.log(`GitHub Pages standalone index.html built: ${outFile} (${(Buffer.byteLength(html, 'utf8') / 1024 / 1024).toFixed(2)} MB)`);
+
+  const docsDir = path.join(rootDir, 'docs');
+  fs.mkdirSync(docsDir, { recursive: true });
+  fs.writeFileSync(path.join(docsDir, 'index.html'), html, 'utf8');
+  fs.writeFileSync(path.join(docsDir, '404.html'), html, 'utf8');
+  fs.writeFileSync(path.join(docsDir, '.nojekyll'), '', 'utf8');
+
+  console.log(`GitHub Pages standalone index.html built: ${outFile} & docs/index.html (${(Buffer.byteLength(html, 'utf8') / 1024 / 1024).toFixed(2)} MB)`);
 }
 
 buildStandaloneHtml().catch((err) => {

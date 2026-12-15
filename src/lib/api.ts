@@ -14,6 +14,7 @@ export function getSessionToken(): string | null {
 
 export async function getActiveBearerToken(): Promise<string | null> {
   if (inMemoryToken) return inMemoryToken;
+  if (isStandaloneMode() || !auth) return null;
   try {
     await auth.authStateReady();
     if (auth.currentUser) {
